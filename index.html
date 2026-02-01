@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Will you be my Valentine?</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: #fbe7ee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+
+  .avatar {
+    font-size: 64px;
+    margin-bottom: 15px;
+  }
+
+  h2 {
+    font-weight: 500;
+    margin-bottom: 30px;
+  }
+
+  .toggle {
+    position: relative;
+    width: 200px;
+    height: 55px;
+    background: #ffd6e4;
+    border-radius: 40px;
+    margin: auto;
+    cursor: pointer;
+  }
+
+  .toggle span {
+    position: absolute;
+    top: 6px;
+    width: 90px;
+    height: 43px;
+    line-height: 43px;
+    text-align: center;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+
+  .yes {
+    left: 6px;
+    background: #ff4f87;
+    color: white;
+  }
+
+  .no {
+    right: 6px;
+    color: #444;
+  }
+
+  .note {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #777;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="avatar">🐱💗</div>
+  <h2><b>Harilu</b> will you be my valentine?</h2>
+
+  <div class="toggle" onclick="sayYes()">
+    <span class="yes">Yes</span>
+    <span class="no">No</span>
+  </div>
+
+  <div class="note">elago “No” button click avvadhu le papa 😌😈</div>
+</div>
+
+<script>
+  function sayYes() {
+    document.querySelector(".card").innerHTML = `
+      <div style="font-size:60px">🥰💖</div>
+      <h2>Yayyy!<br>You’re my Valentine 💕</h2>
+    `;
+  }
+</script>
+
+</body>
+</html>
